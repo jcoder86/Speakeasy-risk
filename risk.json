@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:17:37+00:00",
+  "generated_at": "2026-12-05T14:39:22+00:00",
   "regime": "fragile_calm",
   "regime_label_nl": "Fragiele rust",
   "regime_since": "2025-11-25",
@@ -12,9 +12,9 @@
     }
   },
   "stress": {
-    "score": 41,
+    "score": 46,
     "pillars": {
-      "volatility": 63,
+      "volatility": 77,
       "breadth": 32,
       "credit_fast": 25
     }
@@ -22,55 +22,63 @@
   "drivers": [
     {
       "indicator": "vix_ratio",
-      "percentile": 56,
-      "delta_1m": -30,
-      "note_nl": "VIX-termijnstructuur staat op het 56e risicopercentiel (-30 punten in een maand) — inversie betekent dat de markt nú meer vreest dan straks."
-    },
-    {
-      "indicator": "trend_stress",
-      "percentile": 71,
-      "delta_1m": 25,
-      "note_nl": "Trendstatus S&P 500 staat op het 71e risicopercentiel (+25 punten in een maand) — een koers onder het 200-daags gemiddelde bevestigt de downtrend."
+      "percentile": 78,
+      "delta_1m": 78,
+      "note_nl": "VIX-termijnstructuur staat op het 78e risicopercentiel (+78 punten in een maand) — inversie betekent dat de markt nú meer vreest dan straks."
     },
     {
       "indicator": "margin_debt_yoy",
       "percentile": 69,
       "delta_1m": -14,
       "note_nl": "Margin debt (YoY) staat op het 69e risicopercentiel (-14 punten in een maand) — hard gegroeide beleningen zijn brandstof voor gedwongen verkoop."
+    },
+    {
+      "indicator": "sectors_above_200dma",
+      "percentile": 60,
+      "delta_1m": -9,
+      "note_nl": "Sectorbreedte staat op het 60e risicopercentiel (-9 punten in een maand) — steeds minder sectoren dragen de trend."
     }
   ],
   "analogs": [
     {
-      "period": "1996-03",
-      "fwd_12m_max_dd": -0.076
+      "period": "1996-07",
+      "fwd_12m_max_dd": -0.096
+    },
+    {
+      "period": "1996-08",
+      "fwd_12m_max_dd": -0.096
     },
     {
       "period": "1997-03",
       "fwd_12m_max_dd": -0.108
     },
     {
-      "period": "1997-08",
-      "fwd_12m_max_dd": -0.193
-    },
-    {
-      "period": "1997-11",
-      "fwd_12m_max_dd": -0.193
-    },
-    {
       "period": "1998-01",
       "fwd_12m_max_dd": -0.193
     },
     {
-      "period": "1998-05",
-      "fwd_12m_max_dd": -0.193
+      "period": "1999-02",
+      "fwd_12m_max_dd": -0.121
+    },
+    {
+      "period": "2005-08",
+      "fwd_12m_max_dd": -0.077
+    },
+    {
+      "period": "2005-09",
+      "fwd_12m_max_dd": -0.077
+    },
+    {
+      "period": "2005-12",
+      "fwd_12m_max_dd": -0.077
     },
     {
       "period": "2006-01",
       "fwd_12m_max_dd": -0.077
     },
     {
-      "period": "2006-03",
-      "fwd_12m_max_dd": -0.077
+      "period": "2006-08",
+      "fwd_12m_max_dd": -0.094
     },
     {
       "period": "2006-09",
@@ -81,7 +89,7 @@
       "fwd_12m_max_dd": -0.163
     },
     {
-      "period": "2007-04",
+      "period": "2007-03",
       "fwd_12m_max_dd": -0.186
     },
     {
@@ -89,16 +97,12 @@
       "fwd_12m_max_dd": -0.088
     },
     {
-      "period": "2023-11",
-      "fwd_12m_max_dd": -0.085
-    },
-    {
       "period": "2024-01",
       "fwd_12m_max_dd": -0.085
     },
     {
-      "period": "2024-02",
-      "fwd_12m_max_dd": -0.085
+      "period": "2024-04",
+      "fwd_12m_max_dd": -0.189
     },
     {
       "period": "2024-08",
@@ -109,15 +113,11 @@
       "fwd_12m_max_dd": -0.189
     },
     {
+      "period": "2024-10",
+      "fwd_12m_max_dd": -0.189
+    },
+    {
       "period": "2025-06",
-      "fwd_12m_max_dd": -0.091
-    },
-    {
-      "period": "2025-07",
-      "fwd_12m_max_dd": -0.091
-    },
-    {
-      "period": "2025-08",
       "fwd_12m_max_dd": -0.091
     }
   ],
@@ -127,13 +127,13 @@
     "cape": {
       "percentile": 99,
       "stale": false,
-      "as_of": "2026-11-05",
+      "as_of": "2026-12-05",
       "counts_for_scoring": true
     },
     "excess_cape_yield": {
       "percentile": 99,
       "stale": false,
-      "as_of": "2026-11-05",
+      "as_of": "2026-12-05",
       "counts_for_scoring": true
     },
     "yield_curve_18m_min": {
@@ -155,27 +155,27 @@
       "counts_for_scoring": true
     },
     "vix_ratio": {
-      "percentile": 56,
+      "percentile": 78,
       "stale": false,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "counts_for_scoring": true
     },
     "trend_stress": {
-      "percentile": 71,
+      "percentile": 76,
       "stale": false,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "counts_for_scoring": true
     },
     "sectors_above_200dma": {
       "percentile": 60,
       "stale": false,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "counts_for_scoring": true
     },
     "rsp_spy_6m": {
       "percentile": 4,
       "stale": false,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "counts_for_scoring": true
     },
     "baa_spread": {
