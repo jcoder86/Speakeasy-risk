@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:28:41+00:00",
+  "generated_at": "2026-12-16T16:16:07+00:00",
   "regime": "fragile_calm",
   "regime_label_nl": "Fragiele rust",
   "regime_since": "2025-11-25",
@@ -12,31 +12,31 @@
     }
   },
   "stress": {
-    "score": 53,
+    "score": 54,
     "pillars": {
       "volatility": 85,
-      "breadth": 44,
+      "breadth": 48,
       "credit_fast": 25
     }
   },
   "drivers": [
     {
-      "indicator": "vix_ratio",
-      "percentile": 85,
-      "delta_1m": 31,
-      "note_nl": "VIX-termijnstructuur staat op het 85e risicopercentiel (+31 punten in een maand) — inversie betekent dat de markt nú meer vreest dan straks."
+      "indicator": "sectors_above_200dma",
+      "percentile": 91,
+      "delta_1m": 22,
+      "note_nl": "Sectorbreedte staat op het 91e risicopercentiel (+22 punten in een maand) — steeds minder sectoren dragen de trend."
     },
     {
       "indicator": "trend_stress",
       "percentile": 86,
-      "delta_1m": 17,
-      "note_nl": "Trendstatus S&P 500 staat op het 86e risicopercentiel (+17 punten in een maand) — een koers onder het 200-daags gemiddelde bevestigt de downtrend."
+      "delta_1m": 16,
+      "note_nl": "Trendstatus S&P 500 staat op het 86e risicopercentiel (+16 punten in een maand) — een koers onder het 200-daags gemiddelde bevestigt de downtrend."
     },
     {
-      "indicator": "sectors_above_200dma",
-      "percentile": 83,
-      "delta_1m": 14,
-      "note_nl": "Sectorbreedte staat op het 83e risicopercentiel (+14 punten in een maand) — steeds minder sectoren dragen de trend."
+      "indicator": "margin_debt_yoy",
+      "percentile": 69,
+      "delta_1m": -14,
+      "note_nl": "Margin debt (YoY) staat op het 69e risicopercentiel (-14 punten in een maand) — hard gegroeide beleningen zijn brandstof voor gedwongen verkoop."
     }
   ],
   "analogs": [
@@ -61,11 +61,19 @@
       "fwd_12m_max_dd": -0.121
     },
     {
-      "period": "2005-08",
+      "period": "2000-03",
+      "fwd_12m_max_dd": -0.265
+    },
+    {
+      "period": "2005-06",
       "fwd_12m_max_dd": -0.077
     },
     {
       "period": "2005-09",
+      "fwd_12m_max_dd": -0.077
+    },
+    {
+      "period": "2005-10",
       "fwd_12m_max_dd": -0.077
     },
     {
@@ -93,10 +101,6 @@
       "fwd_12m_max_dd": -0.094
     },
     {
-      "period": "2007-02",
-      "fwd_12m_max_dd": -0.163
-    },
-    {
       "period": "2007-03",
       "fwd_12m_max_dd": -0.186
     },
@@ -115,13 +119,9 @@
     {
       "period": "2025-05",
       "fwd_12m_max_dd": -0.091
-    },
-    {
-      "period": "2025-06",
-      "fwd_12m_max_dd": -0.091
     }
   ],
-  "ai_summary_nl": null,
+  "ai_summary_nl": "De spreiding tussen equal-weight en cap-weight zakte vandaag naar een historisch uitzonderlijk rustige stand, wat betekent dat de rally steeds sterker op een select groepje grote namen leunt — iets wat samenvalt met een scherp gestegen sectorbreedte-risico (91e percentiel, +22 punten deze maand) en een S&P 500 die inmiddels onder zijn 200-daags gemiddelde noteert. Deze combinatie van afnemende marktbreedte en verzwakkende trend past bij het beeld van \"Fragiele rust\": de kwetsbaarheid blijft hoog (77) terwijl de acute stress dit jaar iets opliep, vooral gedreven door volatiliteit. Vergelijkbare constellaties deden zich eerder voor rond 2005-2006 en medio 2025, perioden waarin de daaropvolgende twaalf maanden met relatief beperkte terugvallen van zo'n 6 à 9% verliepen; in andere analoge gevallen, zoals 2000 en 2007, liep de maximale drawdown juist fors hoger op richting de 25 tot 44%. Die spreiding in uitkomsten onderstreept dat eenzelfde rustsignaal in de ene episode tot weinig meer dan een correctie leidde, en in de andere tot een veel diepere terugval.",
   "history_url": "https://raw.githubusercontent.com/jcoder86/Speakeasy-risk/main/history.csv",
   "indicators": {
     "cape": {
@@ -155,27 +155,27 @@
       "counts_for_scoring": true
     },
     "vix_ratio": {
-      "percentile": 85,
+      "percentile": 84,
       "stale": false,
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "counts_for_scoring": true
     },
     "trend_stress": {
       "percentile": 86,
       "stale": false,
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "counts_for_scoring": true
     },
     "sectors_above_200dma": {
-      "percentile": 83,
+      "percentile": 91,
       "stale": false,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "counts_for_scoring": true
     },
     "rsp_spy_6m": {
       "percentile": 5,
       "stale": false,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "counts_for_scoring": true
     },
     "baa_spread": {
