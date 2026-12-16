@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:13:08+00:00",
+  "generated_at": "2026-12-16T01:28:41+00:00",
   "regime": "fragile_calm",
   "regime_label_nl": "Fragiele rust",
   "regime_since": "2025-11-25",
@@ -12,9 +12,9 @@
     }
   },
   "stress": {
-    "score": 52,
+    "score": 53,
     "pillars": {
-      "volatility": 84,
+      "volatility": 85,
       "breadth": 44,
       "credit_fast": 25
     }
@@ -23,14 +23,14 @@
     {
       "indicator": "vix_ratio",
       "percentile": 85,
-      "delta_1m": 41,
-      "note_nl": "VIX-termijnstructuur staat op het 85e risicopercentiel (+41 punten in een maand) — inversie betekent dat de markt nú meer vreest dan straks."
+      "delta_1m": 31,
+      "note_nl": "VIX-termijnstructuur staat op het 85e risicopercentiel (+31 punten in een maand) — inversie betekent dat de markt nú meer vreest dan straks."
     },
     {
       "indicator": "trend_stress",
-      "percentile": 84,
-      "delta_1m": 24,
-      "note_nl": "Trendstatus S&P 500 staat op het 84e risicopercentiel (+24 punten in een maand) — een koers onder het 200-daags gemiddelde bevestigt de downtrend."
+      "percentile": 86,
+      "delta_1m": 17,
+      "note_nl": "Trendstatus S&P 500 staat op het 86e risicopercentiel (+17 punten in een maand) — een koers onder het 200-daags gemiddelde bevestigt de downtrend."
     },
     {
       "indicator": "sectors_above_200dma",
@@ -50,10 +50,6 @@
     },
     {
       "period": "1997-10",
-      "fwd_12m_max_dd": -0.193
-    },
-    {
-      "period": "1998-01",
       "fwd_12m_max_dd": -0.193
     },
     {
@@ -117,11 +113,15 @@
       "fwd_12m_max_dd": -0.189
     },
     {
+      "period": "2025-05",
+      "fwd_12m_max_dd": -0.091
+    },
+    {
       "period": "2025-06",
       "fwd_12m_max_dd": -0.091
     }
   ],
-  "ai_summary_nl": "De marktbreedte is verder weggezakt: de verhouding tussen gelijkgewogen en kapitalisatiegewogen indices staat nu op een historisch zeer rustige stand, wat betekent dat de koersopmars steeds smaller wordt en leunt op een afnemend aantal zwaargewichten. Dit sluit aan bij wat de onderliggende drivers al toonden — een snel oplopende VIX-termijnstructuur, een S&P 500 onder het 200-daags gemiddelde en steeds minder sectoren die de trend dragen, allemaal in een maand tijd fors verslechterd. Het fragiliteitsregime 'Fragiele rust' loopt al sinds eind november en de fragiliteitsscore blijft hoog, terwijl de stressscore de laatste maand duidelijk is opgelopen. Vergelijkbare combinaties van hoge waardering, smalle breedte en oplopende stress deden zich eerder voor rond 2005-2006, waarna de daaropvolgende twaalf maanden relatief mild verliepen met terugvallen van zo'n 6 tot 9 procent, maar ook rond 2007, waarna de terugval veel dieper uitviel; de spreiding in uitkomsten was dus groot en het patroon zelf gaf destijds geen garantie in welke richting het zou kantelen.",
+  "ai_summary_nl": null,
   "history_url": "https://raw.githubusercontent.com/jcoder86/Speakeasy-risk/main/history.csv",
   "indicators": {
     "cape": {
@@ -157,13 +157,13 @@
     "vix_ratio": {
       "percentile": 85,
       "stale": false,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "counts_for_scoring": true
     },
     "trend_stress": {
-      "percentile": 84,
+      "percentile": 86,
       "stale": false,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "counts_for_scoring": true
     },
     "sectors_above_200dma": {
