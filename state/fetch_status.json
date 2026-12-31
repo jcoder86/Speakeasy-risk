@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:04:38+00:00",
+  "generated_at": "2026-12-31T13:24:57+00:00",
   "ok": true,
   "message": "4/11 meetellende indicatoren stale (36%): yield_curve_18m_min, nfci, baa_spread, baa_spread_63d",
   "sources": {
@@ -42,113 +42,113 @@
       "ok": true,
       "error": null,
       "rows_added": 1,
-      "rows_total": 11844,
-      "last_date": "2026-12-29"
+      "rows_total": 11845,
+      "last_date": "2026-12-30"
     },
     "px_vix": {
       "ok": true,
       "error": null,
       "rows_added": 1,
-      "rows_total": 9320,
-      "last_date": "2026-12-30"
+      "rows_total": 9321,
+      "last_date": "2026-12-31"
     },
     "px_vix3m": {
       "ok": true,
       "error": null,
       "rows_added": 1,
-      "rows_total": 5129,
-      "last_date": "2026-12-29"
+      "rows_total": 5130,
+      "last_date": "2026-12-30"
     },
     "px_spy": {
       "ok": true,
       "error": null,
       "rows_added": 1,
-      "rows_total": 8537,
-      "last_date": "2026-12-29"
+      "rows_total": 8538,
+      "last_date": "2026-12-30"
     },
     "px_rsp": {
       "ok": true,
       "error": null,
       "rows_added": 1,
-      "rows_total": 5954,
-      "last_date": "2026-12-29"
+      "rows_total": 5955,
+      "last_date": "2026-12-30"
     },
     "px_xlb": {
       "ok": true,
       "error": null,
       "rows_added": 1,
-      "rows_total": 7047,
-      "last_date": "2026-12-29"
+      "rows_total": 7048,
+      "last_date": "2026-12-30"
     },
     "px_xlc": {
       "ok": true,
       "error": null,
       "rows_added": 1,
-      "rows_total": 2144,
-      "last_date": "2026-12-29"
+      "rows_total": 2145,
+      "last_date": "2026-12-30"
     },
     "px_xle": {
       "ok": true,
       "error": null,
       "rows_added": 1,
-      "rows_total": 7047,
-      "last_date": "2026-12-29"
+      "rows_total": 7048,
+      "last_date": "2026-12-30"
     },
     "px_xlf": {
       "ok": true,
       "error": null,
       "rows_added": 1,
-      "rows_total": 7047,
-      "last_date": "2026-12-29"
+      "rows_total": 7048,
+      "last_date": "2026-12-30"
     },
     "px_xli": {
       "ok": true,
       "error": null,
       "rows_added": 1,
-      "rows_total": 7047,
-      "last_date": "2026-12-29"
+      "rows_total": 7048,
+      "last_date": "2026-12-30"
     },
     "px_xlk": {
       "ok": true,
       "error": null,
       "rows_added": 1,
-      "rows_total": 7047,
-      "last_date": "2026-12-29"
+      "rows_total": 7048,
+      "last_date": "2026-12-30"
     },
     "px_xlp": {
       "ok": true,
       "error": null,
       "rows_added": 1,
-      "rows_total": 7047,
-      "last_date": "2026-12-29"
+      "rows_total": 7048,
+      "last_date": "2026-12-30"
     },
     "px_xlre": {
       "ok": true,
       "error": null,
       "rows_added": 1,
-      "rows_total": 2822,
-      "last_date": "2026-12-29"
+      "rows_total": 2823,
+      "last_date": "2026-12-30"
     },
     "px_xlu": {
       "ok": true,
       "error": null,
       "rows_added": 1,
-      "rows_total": 7047,
-      "last_date": "2026-12-29"
+      "rows_total": 7048,
+      "last_date": "2026-12-30"
     },
     "px_xlv": {
       "ok": true,
       "error": null,
       "rows_added": 1,
-      "rows_total": 7047,
-      "last_date": "2026-12-29"
+      "rows_total": 7048,
+      "last_date": "2026-12-30"
     },
     "px_xly": {
       "ok": true,
       "error": null,
       "rows_added": 1,
-      "rows_total": 7047,
-      "last_date": "2026-12-29"
+      "rows_total": 7048,
+      "last_date": "2026-12-30"
     },
     "cape": {
       "ok": true,
@@ -168,8 +168,8 @@
       "ok": true,
       "error": null,
       "rows_added": 1,
-      "rows_total": 139,
-      "last_date": "2026-12-30"
+      "rows_total": 140,
+      "last_date": "2026-12-31"
     }
   },
   "indicators": {
@@ -209,35 +209,35 @@
       "years_of_history": 55.5
     },
     "top10_concentration": {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "stale": false,
       "counts_for_scoring": false,
       "frequency": "daily",
       "years_of_history": 0.4
     },
     "vix_ratio": {
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "stale": false,
       "counts_for_scoring": true,
       "frequency": "daily",
       "years_of_history": 20.5
     },
     "trend_stress": {
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "stale": false,
       "counts_for_scoring": true,
       "frequency": "daily",
       "years_of_history": 46.0
     },
     "sectors_above_200dma": {
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "stale": false,
       "counts_for_scoring": true,
       "frequency": "daily",
       "years_of_history": 27.2
     },
     "rsp_spy_6m": {
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "stale": false,
       "counts_for_scoring": true,
       "frequency": "daily",
