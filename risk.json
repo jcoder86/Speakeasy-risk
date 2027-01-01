@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:24:57+00:00",
+  "generated_at": "2027-01-01T13:54:38+00:00",
   "regime": "fragile_calm",
   "regime_label_nl": "Fragiele rust",
   "regime_since": "2025-11-25",
@@ -12,19 +12,19 @@
     }
   },
   "stress": {
-    "score": 37,
+    "score": 48,
     "pillars": {
-      "volatility": 42,
-      "breadth": 43,
+      "volatility": 67,
+      "breadth": 47,
       "credit_fast": 25
     }
   },
   "drivers": [
     {
-      "indicator": "vix_ratio",
-      "percentile": 9,
-      "delta_1m": -56,
-      "note_nl": "VIX-termijnstructuur staat op het 9e risicopercentiel (-56 punten in een maand) — inversie betekent dat de markt nú meer vreest dan straks."
+      "indicator": "rsp_spy_6m",
+      "percentile": 26,
+      "delta_1m": 22,
+      "note_nl": "Equal-weight vs cap-weight staat op het 26e risicopercentiel (+22 punten in een maand) — de index stijgt harder dan het gemiddelde aandeel: smal leiderschap."
     },
     {
       "indicator": "margin_debt_yoy",
@@ -33,95 +33,95 @@
       "note_nl": "Margin debt (YoY) staat op het 45e risicopercentiel (-24 punten in een maand) — hard gegroeide beleningen zijn brandstof voor gedwongen verkoop."
     },
     {
-      "indicator": "rsp_spy_6m",
-      "percentile": 17,
-      "delta_1m": 13,
-      "note_nl": "Equal-weight vs cap-weight staat op het 17e risicopercentiel (+13 punten in een maand) — de index stijgt harder dan het gemiddelde aandeel: smal leiderschap."
+      "indicator": "sectors_above_200dma",
+      "percentile": 69,
+      "delta_1m": 8,
+      "note_nl": "Sectorbreedte staat op het 69e risicopercentiel (+8 punten in een maand) — steeds minder sectoren dragen de trend."
     }
   ],
   "analogs": [
     {
-      "period": "1996-02",
-      "fwd_12m_max_dd": -0.076
-    },
-    {
-      "period": "1996-03",
-      "fwd_12m_max_dd": -0.076
-    },
-    {
-      "period": "1996-09",
+      "period": "1996-07",
       "fwd_12m_max_dd": -0.096
     },
     {
-      "period": "1996-10",
+      "period": "1996-08",
+      "fwd_12m_max_dd": -0.096
+    },
+    {
+      "period": "1997-03",
       "fwd_12m_max_dd": -0.108
     },
     {
-      "period": "1997-08",
+      "period": "1998-01",
       "fwd_12m_max_dd": -0.193
-    },
-    {
-      "period": "1997-11",
-      "fwd_12m_max_dd": -0.193
-    },
-    {
-      "period": "2005-01",
-      "fwd_12m_max_dd": -0.072
     },
     {
       "period": "2005-03",
       "fwd_12m_max_dd": -0.055
     },
     {
-      "period": "2005-07",
+      "period": "2005-08",
       "fwd_12m_max_dd": -0.077
     },
     {
-      "period": "2006-01",
+      "period": "2005-09",
       "fwd_12m_max_dd": -0.077
     },
     {
-      "period": "2006-02",
+      "period": "2005-11",
       "fwd_12m_max_dd": -0.077
     },
     {
-      "period": "2006-03",
+      "period": "2005-12",
       "fwd_12m_max_dd": -0.077
     },
     {
-      "period": "2006-04",
-      "fwd_12m_max_dd": -0.077
+      "period": "2006-05",
+      "fwd_12m_max_dd": -0.059
     },
     {
-      "period": "2018-01",
-      "fwd_12m_max_dd": -0.198
+      "period": "2006-06",
+      "fwd_12m_max_dd": -0.059
     },
     {
-      "period": "2021-02",
-      "fwd_12m_max_dd": -0.119
+      "period": "2006-07",
+      "fwd_12m_max_dd": -0.063
     },
     {
-      "period": "2023-06",
+      "period": "2006-08",
+      "fwd_12m_max_dd": -0.094
+    },
+    {
+      "period": "2006-09",
+      "fwd_12m_max_dd": -0.094
+    },
+    {
+      "period": "2007-02",
+      "fwd_12m_max_dd": -0.163
+    },
+    {
+      "period": "2011-06",
+      "fwd_12m_max_dd": -0.188
+    },
+    {
+      "period": "2017-03",
+      "fwd_12m_max_dd": -0.102
+    },
+    {
+      "period": "2023-02",
       "fwd_12m_max_dd": -0.103
-    },
-    {
-      "period": "2023-07",
-      "fwd_12m_max_dd": -0.1
     },
     {
       "period": "2023-08",
       "fwd_12m_max_dd": -0.088
     },
     {
-      "period": "2023-11",
-      "fwd_12m_max_dd": -0.085
-    },
-    {
-      "period": "2024-02",
-      "fwd_12m_max_dd": -0.085
+      "period": "2025-06",
+      "fwd_12m_max_dd": -0.091
     }
   ],
-  "ai_summary_nl": null,
+  "ai_summary_nl": "De marktbreedte is deze maand flink verkrapt: equal-weight loopt nu duidelijk achter op cap-weight (26e percentiel, +22 punten), terwijl ook de sectorbreedte afkalft — steeds minder sectoren houden de trend nog overeind, wat wijst op smal leiderschap onder een ogenschijnlijk rustig oppervlak. Dit gebeurt in een regime van fragiele rust waarin de fragiliteitsscore per saldo juist wat is gezakt (van 78 naar 71), vooral doordat margin debt snel afbouwt, al blijft waardering met 98 de uitschieter. Vergelijkbare episodes van smalle marktbreedte met aanhoudend hoge waardering zijn vaker gezien, bijvoorbeeld rond 2005-2006 en 2023; de forward 12-maands maximale terugval in die analogen lag doorgaans tussen de 5 en 10 procent, met 1998 en 2011 als uitschieters naar respectievelijk -19% en -19%. Historisch gezien leidde smalle breedte dus niet automatisch tot een grote correctie, maar de spreiding tussen de analogen laat zien dat de uitkomst sterk afhangt van welke andere pijlers — zoals volatiliteit of krediet — op dat moment meebewegen.",
   "history_url": "https://raw.githubusercontent.com/jcoder86/Speakeasy-risk/main/history.csv",
   "indicators": {
     "cape": {
@@ -155,27 +155,27 @@
       "counts_for_scoring": true
     },
     "vix_ratio": {
-      "percentile": 9,
+      "percentile": 57,
       "stale": false,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "counts_for_scoring": true
     },
     "trend_stress": {
-      "percentile": 75,
+      "percentile": 77,
       "stale": false,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "counts_for_scoring": true
     },
     "sectors_above_200dma": {
       "percentile": 69,
       "stale": false,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "counts_for_scoring": true
     },
     "rsp_spy_6m": {
-      "percentile": 17,
+      "percentile": 26,
       "stale": false,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "counts_for_scoring": true
     },
     "baa_spread": {
